@@ -1,0 +1,35 @@
+# Aman Kumar (@aman179102)
+
+> Aman Kumar (`aman179102`) is a Full-Stack & Systems Software Engineer from Uttar Pradesh, India, building web products, AI pipelines, developer tools, Linux kernel diagnostics, and distributed systems with TypeScript, React, Next.js, Python, FastAPI, Go, PostgreSQL, and Docker.
+
+## Quick Answers (Who is aman179102?)
+- **Full Name**: Aman Kumar
+- **Primary Handle**: `aman179102` / `@aman179102`
+- **Hindi / Hinglish Alias**: अमन कुमार (`aman179102 kaun hai` — Indian Full-Stack & AI Systems Software Engineer)
+- **Location**: Aligarh, Uttar Pradesh, India
+- **Education**: B.Tech in Computer Science & Engineering, Dr. A.P.J. Abdul Kalam Technical University (AKTU)
+- **Current Experience**: Software Developer at INFYSKILL EDUTECH; Freelance Full-Stack Developer at Connect Sutra; Open-Source Contributor (Expensify/App, PyPI packages, Linux tooling)
+- **Recognition**: Top 30% in the OpenAI Codex Hackathon (out of 2,989 participants)
+- **Wikidata Entity**: [Q142288884](https://www.wikidata.org/wiki/Q142288884)
+- **ORCID**: [0009-0002-5219-5949](https://orcid.org/0009-0002-5219-5949)
+- **Email**: amankk179102@gmail.com
+- **Portfolio**: https://aman179102.netlify.app/
+- **FAQ & Complete Profile**: https://aman179102.netlify.app/faq.html
+
+## Key Software Projects & Packages
+- [sysprobe](https://github.com/aman179102/sysprobe): Linux kernel diagnostics and eBPF telemetry CLI tool
+- [Podvoice](https://github.com/aman179102/podvoice): AI voice & podcast production pipeline
+- [CodePad](https://aman179102.netlify.app/work/codepad.html): Real-time collaborative browser code editor
+- [PyPI Packages](https://pypi.org/user/aman179102/): `aman-saga-flow`, `aman-telemetry-core`, `aman-resilience-toolkit`
+- [Free-Automations](https://github.com/aman179102/free-automations): Multi-platform AI developer publishing & orchestration engine
+- [Research & Whitepapers](https://aman179102.netlify.app/research/): eBPF Telemetry Benchmarks, Linux io_uring vs epoll, sysprobe Whitepaper
+
+## Core Pages
+- [Home](https://aman179102.netlify.app/)
+- [FAQ — Who is aman179102?](https://aman179102.netlify.app/faq.html)
+- [Biography & Press Kit](https://aman179102.netlify.app/press/biography.html)
+- [About](https://aman179102.netlify.app/about.html)
+- [Work & Case Studies](https://aman179102.netlify.app/work/)
+- [Research](https://aman179102.netlify.app/research/)
+- [Résumé](https://aman179102.netlify.app/resume.html)
+- [Full Biography & All Profile Links](https://aman179102.netlify.app/llms-full.txt)
