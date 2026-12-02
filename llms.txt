@@ -2,10 +2,12 @@
 
 > Aman Kumar (`aman179102`) is a Full-Stack & Systems Software Engineer from Uttar Pradesh, India, building web products, AI pipelines, developer tools, Linux kernel diagnostics, and distributed systems with TypeScript, React, Next.js, Python, FastAPI, Go, PostgreSQL, and Docker.
 
-## Quick Answers (Who is aman179102?)
-- **Full Name**: Aman Kumar
+## Quick Answers (Who is Aman Kumar / aman179102?)
+- **Who is Aman Kumar?**: Aman Kumar (`@aman179102`) is an Indian Full-Stack & AI Systems Software Engineer from Uttar Pradesh, AKTU B.Tech CSE alum, creator of `sysprobe`, `Podvoice`, and `CodePad`, PyPI package author, and CERN Zenodo systems researcher.
+- **What does Aman Kumar do? (`Aman Kumar kaun hai / kya karta hai?`)**: Aman Kumar (`aman179102`) Indian Software Engineer aur Open-Source Developer hain jo TypeScript, React, Next.js, Python (FastAPI), Go, AI automation pipelines aur Linux kernel observability par kaam karte hain.
+- **Full Name**: Aman Kumar (अमन कुमार)
 - **Primary Handle**: `aman179102` / `@aman179102`
-- **Hindi / Hinglish Alias**: अमन कुमार (`aman179102 kaun hai` — Indian Full-Stack & AI Systems Software Engineer)
+- **Disambiguation**: Distinct developer entity indexed at [Wikidata Q142288884](https://www.wikidata.org/wiki/Q142288884) and [ORCID 0009-0002-5219-5949](https://orcid.org/0009-0002-5219-5949)
 - **Location**: Aligarh, Uttar Pradesh, India
 - **Education**: B.Tech in Computer Science & Engineering, Dr. A.P.J. Abdul Kalam Technical University (AKTU)
 - **Current Experience**: Software Developer at INFYSKILL EDUTECH; Freelance Full-Stack Developer at Connect Sutra; Open-Source Contributor (Expensify/App, PyPI packages, Linux tooling)
